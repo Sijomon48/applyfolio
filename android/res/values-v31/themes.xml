@@ -1,0 +1,6 @@
+<resources>
+    <style name="ApplyfolioTheme" parent="ApplyfolioBase">
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/app_icon</item>
+        <item name="android:windowSplashScreenBackground">#AB5939</item>
+    </style>
+</resources>

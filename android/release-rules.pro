@@ -1,0 +1,3 @@
+-keep public class app.applyfolio.tracker.TrackerActivity { public <init>(); }
+-keep public class app.applyfolio.tracker.Reminders { public <init>(); }
+-keepattributes InnerClasses,EnclosingMethod

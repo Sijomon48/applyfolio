@@ -1,0 +1,9 @@
+<resources>
+    <style name="ApplyfolioBase" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">#AB5939</item>
+        <item name="android:windowBackground">#F8F7F3</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#F8F7F3</item>
+    </style>
+    <style name="ApplyfolioTheme" parent="ApplyfolioBase"/>
+</resources>

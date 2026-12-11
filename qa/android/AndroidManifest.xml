@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="app.applyfolio.tracker.qa">
+  <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="36"/>
+  <instrumentation android:name=".DeviceChecks" android:targetPackage="app.applyfolio.tracker"/>
+  <application android:label="Applyfolio disposable QA" android:allowBackup="false"/>
+</manifest>
